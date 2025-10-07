@@ -21,5 +21,6 @@ from .swagger import schema_view
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api/', include('colors_exchange.urls', namespace='api')),
+    path('api/auth/', include('auth.urls', namespace='auth')),
     path('swagger/', schema_view.with_ui('swagger', cache_timeout=0), name='schema-swagger-ui'),
 ]
