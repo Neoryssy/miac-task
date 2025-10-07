@@ -4,12 +4,10 @@ from rest_framework import permissions
 
 schema_view = get_schema_view(
     openapi.Info(
-        title="My API",
+        title="MIAC task API",
         default_version='v1',
-        description="Документация для моего API",
-        terms_of_service="https://www.google.com/policies/terms/",
-        contact=openapi.Contact(email="youremail@example.com"),
-        license=openapi.License(name="BSD License"),
+        description="Документация для MIAC task API",
+        contact=openapi.Contact(email="maschenko.dmitry@yandex.ru"),
     ),
     public=True,
     permission_classes=[permissions.AllowAny],
