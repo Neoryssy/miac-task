@@ -31,6 +31,7 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
+    'auth.apps.AuthConfig',
     'colors_exchange.apps.ColorsExchangeConfig',
     'django.contrib.admin',
     'django.contrib.auth',
