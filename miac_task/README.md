@@ -1,0 +1,6 @@
+.env<br />
+ACCESS_TOKEN_LIFETIME=3600<br />
+REFRESH_TOKEN_LIFETIME=604800<br />
+JWT_ALGORITHM=HS256<br />
+JWT_SECRET=secret<br />
+SECRET_KEY=some_key<br />
