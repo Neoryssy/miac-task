@@ -9,3 +9,7 @@ class ColorViewSet(viewsets.ModelViewSet):
 class SellerViewSet(viewsets.ModelViewSet):
   queryset = Seller.objects.all()
   serializer_class = SellerSerializer
+
+  class Meta:
+    
+    
