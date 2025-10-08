@@ -1,2 +1,2 @@
-.env.development
+.env.development<br />
 NEXT_PUBLIC_BASE_API_URL=http://localhost:8000/api
